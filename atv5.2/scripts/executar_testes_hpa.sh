@@ -3,7 +3,7 @@
 # Uso: ./executar_testes_hpa.sh
 
 DURACAO=180
-CONCORRENCIA=20
+CONCORRENCIA=50
 PAUSA_ESTABILIZAR=60
 PAUSA_ESCALAR=300
 DIR_RESULTADOS=~/atv5.2/resultados
@@ -73,17 +73,17 @@ echo "  TESTES DE HPA - INÍCIO"
 echo "  $(date)"
 echo "========================================"
 
-# CPU-bound
-rodar_teste "cpu" "cpu"    "$DIR_HPA/cpu-hpa-cpu.yaml"    30001 "/cpu?n=50000"
-rodar_teste "cpu" "memory" "$DIR_HPA/cpu-hpa-memory.yaml"  30001 "/cpu?n=50000"
+# CPU-bound (n=500000: cálculo pesado de primos)
+rodar_teste "cpu" "cpu"    "$DIR_HPA/cpu-hpa-cpu.yaml"    30001 "/cpu?n=500000"
+rodar_teste "cpu" "memory" "$DIR_HPA/cpu-hpa-memory.yaml"  30001 "/cpu?n=500000"
 
-# Memory-bound
-rodar_teste "mem" "cpu"    "$DIR_HPA/mem-hpa-cpu.yaml"    30002 "/mem?mb=64"
-rodar_teste "mem" "memory" "$DIR_HPA/mem-hpa-memory.yaml"  30002 "/mem?mb=64"
+# Memory-bound (mb=128, hold_ms=2000: aloca 256MB por 2s por requisição)
+rodar_teste "mem" "cpu"    "$DIR_HPA/mem-hpa-cpu.yaml"    30002 "/mem?mb=128&hold_ms=2000"
+rodar_teste "mem" "memory" "$DIR_HPA/mem-hpa-memory.yaml"  30002 "/mem?mb=128&hold_ms=2000"
 
-# IO-bound
-rodar_teste "io" "cpu"    "$DIR_HPA/io-hpa-cpu.yaml"    30003 "/io?kb=1024"
-rodar_teste "io" "memory" "$DIR_HPA/io-hpa-memory.yaml"  30003 "/io?kb=1024"
+# IO-bound (kb=10240: 10MB de escrita/leitura com fsync)
+rodar_teste "io" "cpu"    "$DIR_HPA/io-hpa-cpu.yaml"    30003 "/io?kb=10240"
+rodar_teste "io" "memory" "$DIR_HPA/io-hpa-memory.yaml"  30003 "/io?kb=10240"
 
 echo "========================================"
 echo "  TESTES DE HPA - FIM"
