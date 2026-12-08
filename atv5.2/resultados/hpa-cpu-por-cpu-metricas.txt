@@ -1,0 +1,1115 @@
+
+=== t=0s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   31m          16Mi            
+cpu-app-6647d49c66-9jx48   20m          16Mi            
+cpu-app-6647d49c66-d2zsj   20m          16Mi            
+cpu-app-6647d49c66-d5bj8   2m           31Mi            
+cpu-app-6647d49c66-dvqfv   20m          16Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 22%/50%   1         5         5          61s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          46s    10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          61s    10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          61s    10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          102m   10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          61s    10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          101m   10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          101m   10.244.0.8    minikube   <none>           <none>
+
+=== t=10s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   31m          16Mi            
+cpu-app-6647d49c66-9jx48   20m          16Mi            
+cpu-app-6647d49c66-d2zsj   20m          16Mi            
+cpu-app-6647d49c66-d5bj8   2m           31Mi            
+cpu-app-6647d49c66-dvqfv   20m          16Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 22%/50%   1         5         5          72s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          57s    10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          72s    10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          72s    10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          102m   10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          72s    10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          102m   10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          102m   10.244.0.8    minikube   <none>           <none>
+
+=== t=21s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   31m          16Mi            
+cpu-app-6647d49c66-9jx48   20m          16Mi            
+cpu-app-6647d49c66-d2zsj   20m          16Mi            
+cpu-app-6647d49c66-d5bj8   2m           31Mi            
+cpu-app-6647d49c66-dvqfv   20m          16Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 22%/50%   1         5         5          82s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          67s    10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          82s    10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          82s    10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          102m   10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          82s    10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          102m   10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          102m   10.244.0.8    minikube   <none>           <none>
+
+=== t=31s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   31m          16Mi            
+cpu-app-6647d49c66-9jx48   20m          16Mi            
+cpu-app-6647d49c66-d2zsj   20m          16Mi            
+cpu-app-6647d49c66-d5bj8   2m           31Mi            
+cpu-app-6647d49c66-dvqfv   20m          16Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 22%/50%   1         5         5          93s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          78s    10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          93s    10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          93s    10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          102m   10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          93s    10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          102m   10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          102m   10.244.0.8    minikube   <none>           <none>
+
+=== t=42s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   31m          16Mi            
+cpu-app-6647d49c66-9jx48   20m          16Mi            
+cpu-app-6647d49c66-d2zsj   20m          16Mi            
+cpu-app-6647d49c66-d5bj8   2m           31Mi            
+cpu-app-6647d49c66-dvqfv   20m          16Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 22%/50%   1         5         5          103s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          89s    10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          104s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          104s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          102m   10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          104s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          102m   10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          102m   10.244.0.8    minikube   <none>           <none>
+
+=== t=53s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   31m          16Mi            
+cpu-app-6647d49c66-9jx48   20m          16Mi            
+cpu-app-6647d49c66-d2zsj   20m          16Mi            
+cpu-app-6647d49c66-d5bj8   2m           31Mi            
+cpu-app-6647d49c66-dvqfv   20m          16Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 22%/50%   1         5         5          114s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          99s    10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          114s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          114s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          102m   10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          114s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          102m   10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          102m   10.244.0.8    minikube   <none>           <none>
+
+=== t=63s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   630m         35Mi            
+cpu-app-6647d49c66-9jx48   750m         35Mi            
+cpu-app-6647d49c66-d2zsj   542m         28Mi            
+cpu-app-6647d49c66-d5bj8   701m         38Mi            
+cpu-app-6647d49c66-dvqfv   702m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         5          2m5s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          110s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          2m5s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          2m5s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          103m   10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          2m5s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          103m   10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          103m   10.244.0.8    minikube   <none>           <none>
+
+=== t=74s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   630m         35Mi            
+cpu-app-6647d49c66-9jx48   750m         35Mi            
+cpu-app-6647d49c66-d2zsj   542m         28Mi            
+cpu-app-6647d49c66-d5bj8   701m         38Mi            
+cpu-app-6647d49c66-dvqfv   702m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         5          2m15s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          2m1s    10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          2m16s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          2m16s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          103m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          2m16s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          103m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          103m    10.244.0.8    minikube   <none>           <none>
+
+=== t=85s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   630m         35Mi            
+cpu-app-6647d49c66-9jx48   750m         35Mi            
+cpu-app-6647d49c66-d2zsj   542m         28Mi            
+cpu-app-6647d49c66-d5bj8   701m         38Mi            
+cpu-app-6647d49c66-dvqfv   702m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         5          2m26s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          2m11s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          2m26s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          2m26s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          103m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          2m26s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          103m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          103m    10.244.0.8    minikube   <none>           <none>
+
+=== t=95s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   630m         35Mi            
+cpu-app-6647d49c66-9jx48   750m         35Mi            
+cpu-app-6647d49c66-d2zsj   542m         28Mi            
+cpu-app-6647d49c66-d5bj8   701m         38Mi            
+cpu-app-6647d49c66-dvqfv   702m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         5          2m36s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          2m22s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          2m37s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          2m37s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          103m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          2m37s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          103m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          103m    10.244.0.8    minikube   <none>           <none>
+
+=== t=106s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   630m         35Mi            
+cpu-app-6647d49c66-9jx48   750m         35Mi            
+cpu-app-6647d49c66-d2zsj   542m         28Mi            
+cpu-app-6647d49c66-d5bj8   701m         38Mi            
+cpu-app-6647d49c66-dvqfv   702m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         5          2m47s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          2m32s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          2m47s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          2m47s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          103m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          2m47s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          103m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          103m    10.244.0.8    minikube   <none>           <none>
+
+=== t=116s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   630m         35Mi            
+cpu-app-6647d49c66-9jx48   750m         35Mi            
+cpu-app-6647d49c66-d2zsj   542m         28Mi            
+cpu-app-6647d49c66-d5bj8   701m         38Mi            
+cpu-app-6647d49c66-dvqfv   702m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         5          2m57s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          2m43s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          2m58s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          2m58s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          103m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          2m58s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          103m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          103m    10.244.0.8    minikube   <none>           <none>
+
+=== t=127s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   761m         36Mi            
+cpu-app-6647d49c66-9jx48   741m         36Mi            
+cpu-app-6647d49c66-d2zsj   707m         35Mi            
+cpu-app-6647d49c66-d5bj8   770m         38Mi            
+cpu-app-6647d49c66-dvqfv   753m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1492%/50%   1         5         5          3m8s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          2m53s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          3m8s    10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          3m8s    10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          104m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          3m8s    10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          104m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          104m    10.244.0.8    minikube   <none>           <none>
+
+=== t=137s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   761m         36Mi            
+cpu-app-6647d49c66-9jx48   741m         36Mi            
+cpu-app-6647d49c66-d2zsj   707m         35Mi            
+cpu-app-6647d49c66-d5bj8   770m         38Mi            
+cpu-app-6647d49c66-dvqfv   753m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1492%/50%   1         5         5          3m19s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          3m4s    10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          3m19s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          3m19s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          104m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          3m19s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          104m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          104m    10.244.0.8    minikube   <none>           <none>
+
+=== t=148s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   761m         36Mi            
+cpu-app-6647d49c66-9jx48   741m         36Mi            
+cpu-app-6647d49c66-d2zsj   707m         35Mi            
+cpu-app-6647d49c66-d5bj8   770m         38Mi            
+cpu-app-6647d49c66-dvqfv   753m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1492%/50%   1         5         5          3m29s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          3m14s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          3m29s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          3m29s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          104m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          3m29s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          104m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          104m    10.244.0.8    minikube   <none>           <none>
+
+=== t=158s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   761m         36Mi            
+cpu-app-6647d49c66-9jx48   741m         36Mi            
+cpu-app-6647d49c66-d2zsj   707m         35Mi            
+cpu-app-6647d49c66-d5bj8   770m         38Mi            
+cpu-app-6647d49c66-dvqfv   753m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1492%/50%   1         5         5          3m40s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          3m25s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          3m40s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          3m40s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          104m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          3m40s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          104m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          104m    10.244.0.8    minikube   <none>           <none>
+
+=== t=169s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   761m         36Mi            
+cpu-app-6647d49c66-9jx48   741m         36Mi            
+cpu-app-6647d49c66-d2zsj   707m         35Mi            
+cpu-app-6647d49c66-d5bj8   770m         38Mi            
+cpu-app-6647d49c66-dvqfv   753m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1492%/50%   1         5         5          3m50s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          3m36s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          3m51s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          3m51s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          104m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          3m51s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          104m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          104m    10.244.0.8    minikube   <none>           <none>
+
+=== t=180s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   800m         36Mi            
+cpu-app-6647d49c66-9jx48   791m         36Mi            
+cpu-app-6647d49c66-d2zsj   700m         35Mi            
+cpu-app-6647d49c66-d5bj8   774m         39Mi            
+cpu-app-6647d49c66-dvqfv   776m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1536%/50%   1         5         5          4m1s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          3m46s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          4m1s    10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          4m1s    10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          105m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          4m1s    10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          104m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          104m    10.244.0.8    minikube   <none>           <none>
+
+=== t=190s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   800m         36Mi            
+cpu-app-6647d49c66-9jx48   791m         36Mi            
+cpu-app-6647d49c66-d2zsj   700m         35Mi            
+cpu-app-6647d49c66-d5bj8   774m         39Mi            
+cpu-app-6647d49c66-dvqfv   776m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1536%/50%   1         5         5          4m12s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          3m57s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          4m12s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          4m12s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          105m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          4m12s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          105m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          105m    10.244.0.8    minikube   <none>           <none>
+
+=== t=201s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   800m         36Mi            
+cpu-app-6647d49c66-9jx48   791m         36Mi            
+cpu-app-6647d49c66-d2zsj   700m         35Mi            
+cpu-app-6647d49c66-d5bj8   774m         39Mi            
+cpu-app-6647d49c66-dvqfv   776m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1536%/50%   1         5         5          4m22s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          4m7s    10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          4m22s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          4m22s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          105m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          4m22s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          105m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          105m    10.244.0.8    minikube   <none>           <none>
+
+=== t=211s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   800m         36Mi            
+cpu-app-6647d49c66-9jx48   791m         36Mi            
+cpu-app-6647d49c66-d2zsj   700m         35Mi            
+cpu-app-6647d49c66-d5bj8   774m         39Mi            
+cpu-app-6647d49c66-dvqfv   776m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1536%/50%   1         5         5          4m33s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          4m18s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          4m33s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          4m33s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          105m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          4m33s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          105m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          105m    10.244.0.8    minikube   <none>           <none>
+
+=== t=222s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   800m         36Mi            
+cpu-app-6647d49c66-9jx48   791m         36Mi            
+cpu-app-6647d49c66-d2zsj   700m         35Mi            
+cpu-app-6647d49c66-d5bj8   774m         39Mi            
+cpu-app-6647d49c66-dvqfv   776m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1536%/50%   1         5         5          4m43s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          4m29s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          4m44s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          4m44s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          105m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          4m44s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          105m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          105m    10.244.0.8    minikube   <none>           <none>
+
+=== t=233s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   800m         36Mi            
+cpu-app-6647d49c66-9jx48   791m         36Mi            
+cpu-app-6647d49c66-d2zsj   700m         35Mi            
+cpu-app-6647d49c66-d5bj8   774m         39Mi            
+cpu-app-6647d49c66-dvqfv   776m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1536%/50%   1         5         5          4m54s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          4m39s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          4m54s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          4m54s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          105m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          4m54s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          105m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          105m    10.244.0.8    minikube   <none>           <none>
+
+=== t=243s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   342m         35Mi            
+cpu-app-6647d49c66-9jx48   1041m        36Mi            
+cpu-app-6647d49c66-d2zsj   111m         35Mi            
+cpu-app-6647d49c66-d5bj8   836m         38Mi            
+cpu-app-6647d49c66-dvqfv   362m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1076%/50%   1         5         5          5m4s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          4m50s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          5m5s    10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          5m5s    10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          106m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          5m5s    10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          106m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          106m    10.244.0.8    minikube   <none>           <none>
+
+=== t=254s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   342m         35Mi            
+cpu-app-6647d49c66-9jx48   1041m        36Mi            
+cpu-app-6647d49c66-d2zsj   111m         35Mi            
+cpu-app-6647d49c66-d5bj8   836m         38Mi            
+cpu-app-6647d49c66-dvqfv   362m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1076%/50%   1         5         5          5m15s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          5m      10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          5m15s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          5m15s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          106m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          5m15s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          106m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          106m    10.244.0.8    minikube   <none>           <none>
+
+=== t=264s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   342m         35Mi            
+cpu-app-6647d49c66-9jx48   1041m        36Mi            
+cpu-app-6647d49c66-d2zsj   111m         35Mi            
+cpu-app-6647d49c66-d5bj8   836m         38Mi            
+cpu-app-6647d49c66-dvqfv   362m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1076%/50%   1         5         5          5m26s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          5m11s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          5m26s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          5m26s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          106m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          5m26s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          106m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          106m    10.244.0.8    minikube   <none>           <none>
+
+=== t=275s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   342m         35Mi            
+cpu-app-6647d49c66-9jx48   1041m        36Mi            
+cpu-app-6647d49c66-d2zsj   111m         35Mi            
+cpu-app-6647d49c66-d5bj8   836m         38Mi            
+cpu-app-6647d49c66-dvqfv   362m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1076%/50%   1         5         5          5m36s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          5m21s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          5m36s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          5m36s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          106m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          5m36s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          106m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          106m    10.244.0.8    minikube   <none>           <none>
+
+=== t=286s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   342m         35Mi            
+cpu-app-6647d49c66-9jx48   1041m        36Mi            
+cpu-app-6647d49c66-d2zsj   111m         35Mi            
+cpu-app-6647d49c66-d5bj8   836m         38Mi            
+cpu-app-6647d49c66-dvqfv   362m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1076%/50%   1         5         5          5m47s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          5m32s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          5m47s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          5m47s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          106m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          5m47s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          106m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          106m    10.244.0.8    minikube   <none>           <none>
+
+=== t=296s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   342m         35Mi            
+cpu-app-6647d49c66-9jx48   1041m        36Mi            
+cpu-app-6647d49c66-d2zsj   111m         35Mi            
+cpu-app-6647d49c66-d5bj8   836m         38Mi            
+cpu-app-6647d49c66-dvqfv   362m         35Mi            
+io-app-5c9974589b-5bdqg    1m           16Mi            
+mem-app-5f8474dc88-47xk4   1m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1076%/50%   1         5         5          5m57s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          5m43s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          5m58s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          5m58s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          106m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          5m58s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          106m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          106m    10.244.0.8    minikube   <none>           <none>
+
+=== t=307s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          6m8s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          5m53s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          6m8s    10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          6m8s    10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          107m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          6m8s    10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          107m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          107m    10.244.0.8    minikube   <none>           <none>
+
+=== t=317s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          6m19s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          6m4s    10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          6m19s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          6m19s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          107m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          6m19s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          107m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          107m    10.244.0.8    minikube   <none>           <none>
+
+=== t=328s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          6m29s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          6m15s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          6m30s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          6m30s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          107m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          6m30s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          107m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          107m    10.244.0.8    minikube   <none>           <none>
+
+=== t=339s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          6m40s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          6m25s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          6m40s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          6m40s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          107m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          6m40s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          107m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          107m    10.244.0.8    minikube   <none>           <none>
+
+=== t=349s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          6m51s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          6m36s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          6m51s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          6m51s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          107m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          6m51s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          107m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          107m    10.244.0.8    minikube   <none>           <none>
+
+=== t=360s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          7m1s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          6m46s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          7m1s    10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          7m1s    10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          108m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          7m1s    10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          107m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          107m    10.244.0.8    minikube   <none>           <none>
+
+=== t=371s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          7m12s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          6m57s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          7m12s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          7m12s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          108m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          7m12s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          108m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          108m    10.244.0.8    minikube   <none>           <none>
+
+=== t=381s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          7m22s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          7m8s    10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          7m23s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          7m23s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          108m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          7m23s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          108m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          108m    10.244.0.8    minikube   <none>           <none>
+
+=== t=392s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          7m33s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          7m18s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          7m33s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          7m33s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          108m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          7m33s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          108m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          108m    10.244.0.8    minikube   <none>           <none>
+
+=== t=402s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          7m44s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          7m29s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          7m44s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          7m44s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          108m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          7m44s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          108m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          108m    10.244.0.8    minikube   <none>           <none>
+
+=== t=413s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          7m54s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          7m40s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          7m55s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          7m55s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          108m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          7m55s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          108m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          108m    10.244.0.8    minikube   <none>           <none>
+
+=== t=424s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          8m5s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          7m50s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          8m5s    10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          8m5s    10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          109m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          8m5s    10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          109m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          109m    10.244.0.8    minikube   <none>           <none>
+
+=== t=434s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          8m15s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          8m1s    10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          8m16s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          8m16s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          109m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          8m16s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          109m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          109m    10.244.0.8    minikube   <none>           <none>
+
+=== t=445s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          8m26s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          8m11s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          8m26s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          8m26s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          109m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          8m26s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          109m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          109m    10.244.0.8    minikube   <none>           <none>
+
+=== t=455s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          8m37s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          8m22s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          8m37s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          8m37s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          109m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          8m37s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          109m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          109m    10.244.0.8    minikube   <none>           <none>
+
+=== t=466s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          8m47s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          8m33s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          8m48s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          8m48s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          109m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          8m48s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          109m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          109m    10.244.0.8    minikube   <none>           <none>
+
+=== t=477s ===
+--- Pods ---
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-7p72m   2m           35Mi            
+cpu-app-6647d49c66-9jx48   2m           36Mi            
+cpu-app-6647d49c66-d2zsj   2m           35Mi            
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+cpu-app-6647d49c66-dvqfv   2m           35Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+--- HPA ---
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         5          8m58s
+--- VPA ---
+--- Replicas ---
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+cpu-app-6647d49c66-7p72m   1/1     Running   0          8m43s   10.244.0.15   minikube   <none>           <none>
+cpu-app-6647d49c66-9jx48   1/1     Running   0          8m58s   10.244.0.14   minikube   <none>           <none>
+cpu-app-6647d49c66-d2zsj   1/1     Running   0          8m58s   10.244.0.12   minikube   <none>           <none>
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          109m    10.244.0.7    minikube   <none>           <none>
+cpu-app-6647d49c66-dvqfv   1/1     Running   0          8m58s   10.244.0.13   minikube   <none>           <none>
+io-app-5c9974589b-5bdqg    1/1     Running   0          109m    10.244.0.9    minikube   <none>           <none>
+mem-app-5f8474dc88-47xk4   1/1     Running   0          109m    10.244.0.8    minikube   <none>           <none>
+
+NAME              REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         1          14m
+NAME                       CPU(cores)   MEMORY(bytes)   
+cpu-app-6647d49c66-d5bj8   2m           38Mi            
+io-app-5c9974589b-5bdqg    2m           16Mi            
+mem-app-5f8474dc88-47xk4   2m           15Mi            
+NAME                       READY   STATUS    RESTARTS   AGE
+cpu-app-6647d49c66-d5bj8   1/1     Running   0          115m
+io-app-5c9974589b-5bdqg    1/1     Running   0          115m
+mem-app-5f8474dc88-47xk4   1/1     Running   0          115m
