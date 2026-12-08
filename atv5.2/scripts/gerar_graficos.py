@@ -84,7 +84,7 @@ def plot_teste(app, politica, titulo):
 
     ax1.set_xlabel('Tempo (min)')
     label_uso = 'Uso de CPU (%)' if politica == 'cpu' else 'Uso de Memória (%)'
-    ax1.set_ylabel(label_uso)
+    ax1.set_ylabel(label_uso, color=color_uso)
 
     usos_plot = [u if u is not None else 0 for u in usos]
     ax1.plot(t_min, usos_plot, color=color_uso, linewidth=2, label=label_uso)
@@ -92,15 +92,15 @@ def plot_teste(app, politica, titulo):
     limiar = 50 if politica == 'cpu' else 70
     ax1.axhline(y=limiar, color=color_uso, linestyle='--', alpha=0.5,
                 label=f'Limiar ({limiar}%)')
-    ax1.tick_params(axis='y')
+    ax1.tick_params(axis='y', labelcolor=color_uso)
 
     ax2 = ax1.twinx()
-    ax2.set_ylabel('Réplicas')
+    ax2.set_ylabel('Réplicas', color=color_rep)
     ax2.step(t_min, replicas, color=color_rep, linewidth=2, where='post',
              label='Réplicas')
     ax2.set_ylim(0, 6)
     ax2.set_yticks(range(0, 7))
-    ax2.tick_params(axis='y')
+    ax2.tick_params(axis='y', labelcolor=color_rep)
 
     ax1.axvspan(0, 1, alpha=0.05, color='gray', label='Estabilização')
     ax1.axvspan(1, 4, alpha=0.1, color='orange', label='Carga (180s)')
