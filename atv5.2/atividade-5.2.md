@@ -106,9 +106,24 @@ A geração de carga foi feita com múltiplos workers `curl` em paralelo (bash p
 
 ### 3.2 Resultados HPA (Júlia)
 
+#### Visão geral
+
+![Gráfico comparativo de todos os cenários HPA](resultados/graficos/hpa-comparativo.png)
+
+| App | Política | Escalou? | Réplicas (máx) | Scale-down | Req total | Erros | Tempo médio |
+|-----|----------|----------|----------------|------------|-----------|-------|-------------|
+| CPU | CPU 50% | Sim | 5 | Sim (→1) | 231 | 130 (56%) | 25098ms |
+| CPU | Mem 70% | **Não** | 1 | N/A | 225 | 0 | 25579ms |
+| MEM | CPU 50% | Sim | 5 | Sim (→1) | 1112 | 740 (67%) | 5018ms |
+| MEM | Mem 70% | Sim | 5 | Parcial (→2) | 934 | 571 (61%) | 5995ms |
+| IO | CPU 50% | Sim | 5 | Sim (→1) | 642 | 0 | 8463ms |
+| IO | Mem 70% | Sim | 5 | **Não** (→5) | 666 | 0 | 8345ms |
+
 #### App CPU-bound
 
 **Teste 1 — HPA por CPU (50%)**
+
+![CPU-bound — HPA por CPU](resultados/graficos/hpa-cpu-por-cpu.png)
 
 | Métrica | Valor |
 |---------|-------|
@@ -127,6 +142,8 @@ O HPA escalou rapidamente para 5 réplicas e manteve até o scale-down completo.
 
 **Teste 2 — HPA por memória (70%)**
 
+![CPU-bound — HPA por Memória](resultados/graficos/hpa-cpu-por-memory.png)
+
 | Métrica | Valor |
 |---------|-------|
 | Pico de uso de memória | 62% (40Mi de 64Mi request) |
@@ -142,6 +159,8 @@ O HPA **não escalou** — a aplicação CPU-bound não consome memória signifi
 #### App Memory-bound
 
 **Teste 1 — HPA por CPU (50%)**
+
+![Memory-bound — HPA por CPU](resultados/graficos/hpa-mem-por-cpu.png)
 
 | Métrica | Valor |
 |---------|-------|
@@ -159,6 +178,8 @@ Progressão: idle 4% → 672% (1.5min) → `<unknown>` (2.5-4.5min, pods reinici
 O HPA escalou para 5 réplicas sob carga de CPU. Porém, como cada requisição aloca 128MB de memória sem resource limit, os pods sofreram **OOMKill** e entraram em ciclos de restart — daí o período `<unknown>` nas métricas (Metrics Server não consegue ler pods reiniciando). A taxa de erros alta (67%) reflete os pods crashando e reiniciando.
 
 **Teste 2 — HPA por memória (70%)**
+
+![Memory-bound — HPA por Memória](resultados/graficos/hpa-mem-por-memory.png)
 
 | Métrica | Valor |
 |---------|-------|
@@ -178,6 +199,8 @@ O HPA escalou rapidamente ao detectar memória a 3324%. Mesmo com 5 réplicas, o
 
 **Teste 1 — HPA por CPU (50%)**
 
+![IO-bound — HPA por CPU](resultados/graficos/hpa-io-por-cpu.png)
+
 | Métrica | Valor |
 |---------|-------|
 | Pico de uso de CPU | 226% (113m por pod no pico) |
@@ -195,6 +218,8 @@ O IO-app gerou carga de CPU moderada (operações de IO com fsync consomem CPU n
 
 **Teste 2 — HPA por memória (70%)**
 
+![IO-bound — HPA por Memória](resultados/graficos/hpa-io-por-memory.png)
+
 | Métrica | Valor |
 |---------|-------|
 | Pico de uso de memória | 379% (243Mi, ~6x o request de 64Mi) |
@@ -208,6 +233,13 @@ O IO-app gerou carga de CPU moderada (operações de IO com fsync consomem CPU n
 Progressão: 212% (1min, já alto) → 371% (2min) → 379% (4min) → 357% (5-9min, estável).
 
 O IO-app mantém alta ocupação de memória (buffers de IO) mesmo em idle — o uso de memória **não caiu** após o fim da carga (ficou em 357%). Isso impediu o scale-down completamente. Esta é uma característica importante: aplicações IO-bound que mantêm buffers em memória tornam a política HPA por memória problemática, pois nunca fazem scale-down.
+
+#### Conclusões HPA
+
+1. **A política por CPU é a mais eficaz para scale-up e scale-down**: funcionou corretamente nas 3 apps, com scale-down completo em todos os casos.
+2. **A política por memória é problemática**: não escalou para CPU-bound (memória não é o gargalo), e não fez scale-down para IO-bound (memória não é liberada após a carga).
+3. **Sem resource limits, apps memory-bound sofrem OOMKill**: o HPA adiciona réplicas, mas cada uma continua alocando memória sem limites, gerando crashes em cascata.
+4. **O HPA reage em ~30-60s** após a carga começar, e o scale-down padrão leva ~5 min de estabilização.
 
 ### 3.3 Resultados VPA (Eyshila)
 
