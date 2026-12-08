@@ -1,0 +1,22 @@
+# Política 1 (VPA Off): só calcula recomendações, não altera os pods
+apiVersion: autoscaling.k8s.io/v1
+kind: VerticalPodAutoscaler
+metadata:
+  name: mem-app-vpa-off
+spec:
+  targetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: mem-app
+  updatePolicy:
+    updateMode: "Off"
+  resourcePolicy:
+    containerPolicies:
+      - containerName: "*"
+        controlledResources: ["cpu", "memory"]
+        minAllowed:
+          cpu: 25m
+          memory: 64Mi
+        maxAllowed:
+          cpu: "1"
+          memory: 2Gi
