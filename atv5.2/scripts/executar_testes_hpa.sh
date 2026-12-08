@@ -91,29 +91,33 @@ rodar_teste() {
   echo "  APP: $APP | POLÍTICA: $POLITICA"
   echo "============================================"
 
-  echo "[1/6] Aplicando HPA..."
+  echo "[1/7] Resetando deployment para 1 réplica..."
+  kubectl scale deployment/${APP}-app --replicas=1
+  sleep 15
+
+  echo "[2/7] Aplicando HPA..."
   kubectl apply -f "$ARQUIVO_HPA"
 
-  echo "[2/6] Esperando ${PAUSA_ESTABILIZAR}s para estabilizar..."
+  echo "[3/7] Esperando ${PAUSA_ESTABILIZAR}s para estabilizar..."
   sleep $PAUSA_ESTABILIZAR
 
-  echo "[3/6] Estado antes do teste:"
+  echo "[4/7] Estado antes do teste:"
   kubectl get hpa
   kubectl top pods
 
-  echo "[4/6] Iniciando coleta de métricas em background..."
+  echo "[5/7] Iniciando coleta de métricas em background..."
   ~/atv5.2/scripts/coletar_metricas.sh $((DURACAO + PAUSA_ESCALAR)) "${SAIDA}-metricas.txt" &
   PID_METRICAS=$!
 
   local URL="http://${MINIKUBE_IP}:${PORTA}${ENDPOINT}"
-  echo "[5/6] Rodando teste de carga (${DURACAO}s, ${CONCORRENCIA} workers)..."
+  echo "[6/7] Rodando teste de carga (${DURACAO}s, ${CONCORRENCIA} workers)..."
   echo "  URL: $URL"
   gerar_carga "$URL" "$DURACAO" "$CONCORRENCIA" "${SAIDA}-carga.txt"
 
-  echo "[5.5/6] Esperando ${PAUSA_ESCALAR}s para observar scale-down..."
+  echo "[6.5/7] Esperando ${PAUSA_ESCALAR}s para observar scale-down..."
   sleep $PAUSA_ESCALAR
 
-  echo "[6/6] Estado final:"
+  echo "[7/7] Estado final:"
   kubectl get hpa | tee -a "${SAIDA}-metricas.txt"
   kubectl top pods | tee -a "${SAIDA}-metricas.txt"
   kubectl get pods | tee -a "${SAIDA}-metricas.txt"
