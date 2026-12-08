@@ -136,9 +136,9 @@ A geração de carga foi feita com múltiplos workers `curl` em paralelo (bash p
 | Tempo médio de resposta | 25098ms |
 | Req/s | 1.28 |
 
-Progressão do uso de CPU: idle 4% → 1330% (1min) → 1492% (3min) → 1536% (4min) → 1076% (5min, fim da carga) → 4% (6min).
+Progressão do uso de CPU: idle 4% → 1330% (2min) → 1492% (3min) → 1536% (4min) → 1076% (5min, fim da carga) → 4% (6min).
 
-O HPA escalou rapidamente para 5 réplicas e manteve até o scale-down completo. A taxa de erros alta é esperada: cada requisição calcula 500.000 primos, levando ~25s por req — os timeouts de 30s foram atingidos em vários casos. Após o fim da carga, o scale-down levou ~5 min (período padrão de estabilização do K8s).
+O HPA escalou gradualmente (1→3→4→5 réplicas em ~1 minuto) após detectar CPU acima do limiar. A taxa de erros alta é esperada: cada requisição calcula 500.000 primos, levando ~25s por req — os timeouts de 30s foram atingidos em vários casos. Após o fim da carga, o scale-down levou ~5 min (período padrão de estabilização do K8s).
 
 **Teste 2 — HPA por memória (70%)**
 

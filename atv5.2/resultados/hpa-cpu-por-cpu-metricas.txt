@@ -11,7 +11,7 @@ io-app-5c9974589b-5bdqg    2m           16Mi
 mem-app-5f8474dc88-47xk4   2m           15Mi            
 --- HPA ---
 NAME              REFERENCE            TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
-cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 22%/50%   1         5         5          61s
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         1          61s
 --- VPA ---
 --- Replicas ---
 NAME                       READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
@@ -35,7 +35,7 @@ io-app-5c9974589b-5bdqg    2m           16Mi
 mem-app-5f8474dc88-47xk4   2m           15Mi            
 --- HPA ---
 NAME              REFERENCE            TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
-cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 22%/50%   1         5         5          72s
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         1          72s
 --- VPA ---
 --- Replicas ---
 NAME                       READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
@@ -59,7 +59,7 @@ io-app-5c9974589b-5bdqg    2m           16Mi
 mem-app-5f8474dc88-47xk4   2m           15Mi            
 --- HPA ---
 NAME              REFERENCE            TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
-cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 22%/50%   1         5         5          82s
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         1          82s
 --- VPA ---
 --- Replicas ---
 NAME                       READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
@@ -83,7 +83,7 @@ io-app-5c9974589b-5bdqg    2m           16Mi
 mem-app-5f8474dc88-47xk4   2m           15Mi            
 --- HPA ---
 NAME              REFERENCE            TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
-cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 22%/50%   1         5         5          93s
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         1          93s
 --- VPA ---
 --- Replicas ---
 NAME                       READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
@@ -107,7 +107,7 @@ io-app-5c9974589b-5bdqg    2m           16Mi
 mem-app-5f8474dc88-47xk4   2m           15Mi            
 --- HPA ---
 NAME              REFERENCE            TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
-cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 22%/50%   1         5         5          103s
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         1          103s
 --- VPA ---
 --- Replicas ---
 NAME                       READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
@@ -131,7 +131,7 @@ io-app-5c9974589b-5bdqg    2m           16Mi
 mem-app-5f8474dc88-47xk4   2m           15Mi            
 --- HPA ---
 NAME              REFERENCE            TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
-cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 22%/50%   1         5         5          114s
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 4%/50%   1         5         1          114s
 --- VPA ---
 --- Replicas ---
 NAME                       READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
@@ -155,7 +155,7 @@ io-app-5c9974589b-5bdqg    1m           16Mi
 mem-app-5f8474dc88-47xk4   1m           15Mi            
 --- HPA ---
 NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
-cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         5          2m5s
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         1          2m5s
 --- VPA ---
 --- Replicas ---
 NAME                       READY   STATUS    RESTARTS   AGE    IP            NODE       NOMINATED NODE   READINESS GATES
@@ -179,7 +179,7 @@ io-app-5c9974589b-5bdqg    1m           16Mi
 mem-app-5f8474dc88-47xk4   1m           15Mi            
 --- HPA ---
 NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
-cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         5          2m15s
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         3          2m15s
 --- VPA ---
 --- Replicas ---
 NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
@@ -203,7 +203,7 @@ io-app-5c9974589b-5bdqg    1m           16Mi
 mem-app-5f8474dc88-47xk4   1m           15Mi            
 --- HPA ---
 NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
-cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         5          2m26s
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         3          2m26s
 --- VPA ---
 --- Replicas ---
 NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
@@ -227,7 +227,7 @@ io-app-5c9974589b-5bdqg    1m           16Mi
 mem-app-5f8474dc88-47xk4   1m           15Mi            
 --- HPA ---
 NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
-cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         5          2m36s
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         4          2m36s
 --- VPA ---
 --- Replicas ---
 NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
@@ -251,7 +251,7 @@ io-app-5c9974589b-5bdqg    1m           16Mi
 mem-app-5f8474dc88-47xk4   1m           15Mi            
 --- HPA ---
 NAME              REFERENCE            TARGETS          MINPODS   MAXPODS   REPLICAS   AGE
-cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         5          2m47s
+cpu-app-hpa-cpu   Deployment/cpu-app   cpu: 1330%/50%   1         5         4          2m47s
 --- VPA ---
 --- Replicas ---
 NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
