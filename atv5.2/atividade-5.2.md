@@ -239,7 +239,8 @@ O IO-app mantém alta ocupação de memória (buffers de IO) mesmo em idle — o
 1. **A política por CPU é a mais eficaz para scale-up e scale-down**: funcionou corretamente nas 3 apps, com scale-down completo em todos os casos.
 2. **A política por memória é problemática**: não escalou para CPU-bound (memória não é o gargalo), e não fez scale-down para IO-bound (memória não é liberada após a carga).
 3. **Sem resource limits, apps memory-bound sofrem OOMKill**: o HPA adiciona réplicas, mas cada uma continua alocando memória sem limites, gerando crashes em cascata.
-4. **O HPA reage em ~30-60s** após a carga começar, e o scale-down padrão leva ~5 min de estabilização.
+4. **O limite de 5 réplicas prejudicou o escalonamento**: em vários cenários (CPU-bound por CPU com 1536%, Memory-bound por memória com 3324%), o uso de recursos permaneceu muito acima do limiar mesmo com 5 réplicas. O HPA não conseguiu reduzir a utilização para o nível desejado porque atingiu o `maxReplicas`. Com um limite maior, o HPA teria criado mais pods e distribuído melhor a carga, reduzindo erros e tempo de resposta.
+5. **O HPA reage em ~30-60s** após a carga começar, e o scale-down padrão leva ~5 min de estabilização.
 
 ### 3.3 Resultados VPA (Eyshila)
 
