@@ -84,7 +84,7 @@ def plot_teste(app, politica, titulo):
 
     ax1.set_xlabel('Tempo (min)')
     label_uso = 'Uso de CPU (%)' if politica == 'cpu' else 'Uso de Memória (%)'
-    ax1.set_ylabel(label_uso, color=color_uso)
+    ax1.set_ylabel(label_uso)
 
     usos_plot = [u if u is not None else 0 for u in usos]
     ax1.plot(t_min, usos_plot, color=color_uso, linewidth=2, label=label_uso)
@@ -92,23 +92,24 @@ def plot_teste(app, politica, titulo):
     limiar = 50 if politica == 'cpu' else 70
     ax1.axhline(y=limiar, color=color_uso, linestyle='--', alpha=0.5,
                 label=f'Limiar ({limiar}%)')
-    ax1.tick_params(axis='y', labelcolor=color_uso)
+    ax1.tick_params(axis='y')
 
     ax2 = ax1.twinx()
-    ax2.set_ylabel('Réplicas', color=color_rep)
+    ax2.set_ylabel('Réplicas')
     ax2.step(t_min, replicas, color=color_rep, linewidth=2, where='post',
              label='Réplicas')
     ax2.set_ylim(0, 6)
     ax2.set_yticks(range(0, 7))
-    ax2.tick_params(axis='y', labelcolor=color_rep)
+    ax2.tick_params(axis='y')
 
-    # Marcar fases
     ax1.axvspan(0, 1, alpha=0.05, color='gray', label='Estabilização')
     ax1.axvspan(1, 4, alpha=0.1, color='orange', label='Carga (180s)')
 
     lines1, labels1 = ax1.get_legend_handles_labels()
     lines2, labels2 = ax2.get_legend_handles_labels()
-    ax1.legend(lines1 + lines2, labels1 + labels2, loc='upper right', fontsize=8)
+    ax1.legend(lines1 + lines2, labels1 + labels2, fontsize=8,
+               framealpha=0.95, loc='upper center', ncol=5,
+               bbox_to_anchor=(0.5, -0.12))
 
     plt.title(titulo, fontsize=13, fontweight='bold')
     fig.tight_layout()
@@ -146,19 +147,31 @@ def plot_comparativo():
         ax.plot(t_min, usos_plot, color='#e74c3c', linewidth=1.5, label='Uso (%)')
         limiar = 50 if politica == 'cpu' else 70
         ax.axhline(y=limiar, color='#e74c3c', linestyle='--', alpha=0.4)
+        ax.tick_params(axis='y')
 
         ax2 = ax.twinx()
         ax2.step(t_min, replicas, color='#3498db', linewidth=1.5, where='post',
                  label='Réplicas')
         ax2.set_ylim(0, 6)
         ax2.set_yticks([1, 3, 5])
+        ax2.tick_params(axis='y')
 
         ax.set_title(titulo, fontsize=10, fontweight='bold')
         if row == 1:
             ax.set_xlabel('Tempo (min)')
 
+    from matplotlib.lines import Line2D
+    from matplotlib.patches import Patch
+    legend_elements = [
+        Line2D([0], [0], color='#e74c3c', lw=1.5, label='Uso (%)'),
+        Line2D([0], [0], color='#e74c3c', lw=1, ls='--', alpha=0.5, label='Limiar'),
+        Line2D([0], [0], color='#3498db', lw=1.5, label='Réplicas'),
+    ]
+    fig.legend(handles=legend_elements, loc='lower center', ncol=3, fontsize=10,
+               framealpha=0.95)
+
     fig.suptitle('Resultados HPA — Todos os Cenários', fontsize=14, fontweight='bold')
-    fig.tight_layout()
+    fig.tight_layout(rect=[0, 0.05, 1, 1])
     caminho = os.path.join(DIR_GRAFICOS, 'hpa-comparativo.png')
     fig.savefig(caminho, dpi=150)
     plt.close(fig)
