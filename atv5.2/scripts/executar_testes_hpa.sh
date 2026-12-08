@@ -1,9 +1,10 @@
 #!/bin/bash
-# Roda todos os testes de HPA automaticamente
+# Executa todos os testes de HPA automaticamente
 # Uso: ./executar_testes_hpa.sh
+# Requer apenas curl (nenhuma dependência externa)
 
 DURACAO=180
-CONCORRENCIA=50
+CONCORRENCIA=30
 PAUSA_ESTABILIZAR=60
 PAUSA_ESCALAR=300
 DIR_RESULTADOS=~/atv5.2/resultados
@@ -13,12 +14,69 @@ mkdir -p "$DIR_RESULTADOS"
 
 MINIKUBE_IP=$(minikube ip)
 
-if ! command -v hey &> /dev/null; then
-  echo "Instalando hey..."
-  wget -qO /tmp/hey https://hey-release.s3.us-east-2.amazonaws.com/hey_linux_amd64
-  chmod +x /tmp/hey
-  sudo mv /tmp/hey /usr/local/bin/hey
-fi
+gerar_carga() {
+  local URL=$1
+  local DURACAO=$2
+  local CONCORRENCIA=$3
+  local SAIDA=$4
+  local FIM=$((SECONDS + DURACAO))
+  local TOTAL=0
+  local ERROS=0
+
+  echo "url: $URL" > "$SAIDA"
+  echo "concorrencia: $CONCORRENCIA" >> "$SAIDA"
+  echo "duracao: ${DURACAO}s" >> "$SAIDA"
+  echo "inicio: $(date)" >> "$SAIDA"
+  echo "" >> "$SAIDA"
+
+  for i in $(seq 1 $CONCORRENCIA); do
+    (
+      while [ $SECONDS -lt $FIM ]; do
+        INICIO_REQ=$(date +%s%N)
+        HTTP_CODE=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "$URL")
+        FIM_REQ=$(date +%s%N)
+        TEMPO_MS=$(( (FIM_REQ - INICIO_REQ) / 1000000 ))
+        echo "$SECONDS ${HTTP_CODE} ${TEMPO_MS}ms"
+      done
+    ) >> "${SAIDA}.worker${i}" 2>/dev/null &
+  done
+
+  wait
+
+  echo "" >> "$SAIDA"
+  echo "=== RESUMO ===" >> "$SAIDA"
+  echo "fim: $(date)" >> "$SAIDA"
+
+  TOTAL=0
+  ERROS=0
+  SOMA_MS=0
+  for f in "${SAIDA}".worker*; do
+    while read -r T CODE MS; do
+      TOTAL=$((TOTAL + 1))
+      VAL=${MS%ms}
+      SOMA_MS=$((SOMA_MS + VAL))
+      if [ "$CODE" != "200" ]; then
+        ERROS=$((ERROS + 1))
+      fi
+    done < "$f"
+    cat "$f" >> "$SAIDA"
+    rm "$f"
+  done
+
+  if [ $TOTAL -gt 0 ]; then
+    MEDIA=$((SOMA_MS / TOTAL))
+  else
+    MEDIA=0
+  fi
+
+  echo "" >> "$SAIDA"
+  echo "total_requisicoes: $TOTAL" >> "$SAIDA"
+  echo "erros: $ERROS" >> "$SAIDA"
+  echo "tempo_medio: ${MEDIA}ms" >> "$SAIDA"
+  echo "req_por_segundo: $(echo "scale=2; $TOTAL / $DURACAO" | bc)" >> "$SAIDA"
+
+  echo "  Requisições: $TOTAL | Erros: $ERROS | Tempo médio: ${MEDIA}ms | Req/s: $(echo "scale=2; $TOTAL / $DURACAO" | bc)"
+}
 
 rodar_teste() {
   local APP=$1
@@ -47,16 +105,18 @@ rodar_teste() {
   ~/atv5.2/scripts/coletar_metricas.sh $((DURACAO + PAUSA_ESCALAR)) "${SAIDA}-metricas.txt" &
   PID_METRICAS=$!
 
-  echo "[5/6] Rodando teste de carga (${DURACAO}s, ${CONCORRENCIA} conexões)..."
-  hey -z "${DURACAO}s" -c "$CONCORRENCIA" "http://${MINIKUBE_IP}:${PORTA}${ENDPOINT}" > "${SAIDA}-carga.txt" 2>&1
-  cat "${SAIDA}-carga.txt"
+  local URL="http://${MINIKUBE_IP}:${PORTA}${ENDPOINT}"
+  echo "[5/6] Rodando teste de carga (${DURACAO}s, ${CONCORRENCIA} workers)..."
+  echo "  URL: $URL"
+  gerar_carga "$URL" "$DURACAO" "$CONCORRENCIA" "${SAIDA}-carga.txt"
 
-  echo "[5.5/6] Esperando ${PAUSA_ESCALAR}s para observar escalonamento pós-carga..."
+  echo "[5.5/6] Esperando ${PAUSA_ESCALAR}s para observar scale-down..."
   sleep $PAUSA_ESCALAR
 
   echo "[6/6] Estado final:"
-  kubectl get hpa >> "${SAIDA}-metricas.txt"
-  kubectl top pods >> "${SAIDA}-metricas.txt"
+  kubectl get hpa | tee -a "${SAIDA}-metricas.txt"
+  kubectl top pods | tee -a "${SAIDA}-metricas.txt"
+  kubectl get pods | tee -a "${SAIDA}-metricas.txt"
 
   wait $PID_METRICAS 2>/dev/null
 
@@ -72,6 +132,17 @@ echo "========================================"
 echo "  TESTES DE HPA - INÍCIO"
 echo "  $(date)"
 echo "========================================"
+
+# Verificação rápida: curl funciona?
+echo "Testando conectividade..."
+TEST=$(curl -s -o /dev/null -w "%{http_code}" --max-time 5 "http://${MINIKUBE_IP}:30001/health")
+if [ "$TEST" != "200" ]; then
+  echo "ERRO: não conseguiu acessar a app CPU em http://${MINIKUBE_IP}:30001/health (HTTP $TEST)"
+  echo "Verifique se os pods estão rodando e os services estão corretos."
+  exit 1
+fi
+echo "OK — apps acessíveis."
+echo ""
 
 # CPU-bound (n=500000: cálculo pesado de primos)
 rodar_teste "cpu" "cpu"    "$DIR_HPA/cpu-hpa-cpu.yaml"    30001 "/cpu?n=500000"
